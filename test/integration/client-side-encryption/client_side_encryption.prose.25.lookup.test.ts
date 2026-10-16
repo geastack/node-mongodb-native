@@ -43,15 +43,15 @@ describe('25. Test $lookup', defaultMetadata, function () {
   before(async function () {
     const mochaTest = { metadata: defaultMetadata };
 
-    if (!this.configuration.filters.MongoDBVersionFilter.filter(mochaTest)) {
+    if (this.configuration.filters.MongoDBVersionFilter.filter(mochaTest) !== true) {
       return;
     }
 
-    if (!this.configuration.filters.MongoDBTopologyFilter.filter(mochaTest)) {
+    if (this.configuration.filters.MongoDBTopologyFilter.filter(mochaTest) !== true) {
       return;
     }
 
-    if (!this.configuration.filters.ClientSideEncryptionFilter.filter(mochaTest)) {
+    if (this.configuration.filters.ClientSideEncryptionFilter.filter(mochaTest) !== true) {
       return;
     }
 
