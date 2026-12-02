@@ -1,3 +1,5 @@
+> **This is GeaStack's fork of [mongodb/node-mongodb-native](https://github.com/mongodb/node-mongodb-native)**, kept as a test subject for geatsc's [node-compat](https://github.com/geastack/node-compat) work. It differs from upstream only by CI workflows (a CLA check and a linear-history check) and a small test-environment fix. For the driver itself, use the [upstream project](https://github.com/mongodb/node-mongodb-native).
+
 # MongoDB Node.js Driver
 
 The official [MongoDB](https://www.mongodb.com/) driver for Node.js.
